@@ -43,7 +43,7 @@ gfortran -c -fprofile-arcs -ftest-coverage my_module.f90 my_program.f90 -o my_pr
 ./my_program
 
 # Last, generate the .gcov files (if in a single directory, 'gcov -o ./ *.o' will work):
-find ./ -type f -name "*.o" -exec gcov -o ./ {}
+find ./ -type f -name "*.o" -execdir gcov -o ./ {};
 ```
 
 ## See also
